@@ -59,3 +59,6 @@ status_line = ["current-dir", "context-remaining", "five-hour-limit", "weekly-li
 
 [plugins."github@openai-curated"]
 enabled = true
+
+[features]
+hooks = true
