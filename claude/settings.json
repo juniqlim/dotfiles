@@ -70,5 +70,6 @@
   "skipDangerousModePermissionPrompt": true,
   "autoCompactEnabled": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "cleanupPeriodDays": 3650
 }
