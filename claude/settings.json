@@ -1,4 +1,7 @@
 {
+  "env": {
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/develop/code/juniqlim/dotfiles/claude/mods/n"
+  },
   "disableClaudeAiConnectors": true,
   "hooks": {
     "UserPromptSubmit": [
