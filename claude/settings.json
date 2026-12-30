@@ -61,7 +61,7 @@
   },
   "tui": "default",
   "skipDangerousModePermissionPrompt": true,
-  "autoCompactEnabled": true,
+  "autoCompactEnabled": false,
   "agentPushNotifEnabled": true,
   "voiceEnabled": true,
   "cleanupPeriodDays": 3650
