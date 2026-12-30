@@ -13,6 +13,8 @@ ln -sf "$DOTFILES_DIR/ghostty/config" "$HOME/Library/Application Support/com.mit
 mkdir -p "$HOME/.claude"
 ln -sf "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude/settings.json"
 ln -sf "$DOTFILES_DIR/claude/sync-sessions.sh" "$HOME/.claude/sync-sessions.sh"
+mkdir -p "$HOME/.claude/skills"
+ln -sfn "$DOTFILES_DIR/claude/skills/push-session" "$HOME/.claude/skills/push-session"
 
 # codex
 mkdir -p "$HOME/.codex"
