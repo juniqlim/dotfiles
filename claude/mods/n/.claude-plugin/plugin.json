@@ -1,1 +1,1 @@
-{ "name": "n", "version": "0.1.0", "description": "/n 으로 /clear 를 실행한다" }
+{ "name": "n", "version": "0.1.0", "description": "/n 으로 /clear, /nr 로 /clear 후 /recap 을 실행한다" }
