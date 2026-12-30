@@ -1,8 +1,10 @@
 import importlib.util
 import json
 import pathlib
+import sys
 import unittest
 
+sys.dont_write_bytecode = True
 path = pathlib.Path(__file__).resolve().parents[2] / "claude" / "merge-session.py"
 spec = importlib.util.spec_from_file_location("merge_session", path)
 m = importlib.util.module_from_spec(spec)
