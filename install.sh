@@ -16,6 +16,7 @@ ln -sf "$DOTFILES_DIR/claude/sync-sessions.sh" "$HOME/.claude/sync-sessions.sh"
 mkdir -p "$HOME/.claude/skills"
 ln -sfn "$DOTFILES_DIR/claude/skills/push-session" "$HOME/.claude/skills/push-session"
 ln -sfn "$DOTFILES_DIR/claude/skills/pull-session" "$HOME/.claude/skills/pull-session"
+ln -sfn "$DOTFILES_DIR/claude/skills/df" "$HOME/.claude/skills/df"
 
 # codex
 mkdir -p "$HOME/.codex"
