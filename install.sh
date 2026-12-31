@@ -13,6 +13,7 @@ ln -sf "$DOTFILES_DIR/ghostty/config" "$HOME/Library/Application Support/com.mit
 mkdir -p "$HOME/.claude"
 ln -sf "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude/settings.json"
 ln -sf "$DOTFILES_DIR/claude/sync-sessions.sh" "$HOME/.claude/sync-sessions.sh"
+ln -sf "$DOTFILES_DIR/claude/statusline-command.sh" "$HOME/.claude/statusline-command.sh"
 mkdir -p "$HOME/.claude/skills"
 ln -sfn "$DOTFILES_DIR/claude/skills/push-session" "$HOME/.claude/skills/push-session"
 ln -sfn "$DOTFILES_DIR/claude/skills/pull-session" "$HOME/.claude/skills/pull-session"
@@ -38,7 +39,7 @@ ln -sf "$DOTFILES_DIR/growterm/config.toml" "$HOME/.config/growterm/config.toml"
 ln -sf "$HOME/Library/Mobile Documents/com~apple~CloudDocs/.secrets" "$HOME/.secrets"
 
 # shortcut
-ln -sf "$HOME/develop/code/juniqlim" "$HOME/j"
+ln -sfn "$HOME/develop/code/juniqlim" "$HOME/j"
 
 echo "dotfiles linked."
 
