@@ -27,7 +27,7 @@ jenv() {
 eval "$(pyenv init -)"
 
 # Added by Antigravity
-export PATH="/Users/juniq/.antigravity/antigravity/bin:$PATH"
+export PATH="$PATH:/Users/juniq/.antigravity/antigravity/bin"
 export PATH="$HOME/.local/bin:$PATH"
 
 # Claude Code alias
@@ -36,7 +36,7 @@ alias cc="claude --dangerously-skip-permissions"
 alias ccc="clear && cc"
 alias cx="codex --dangerously-bypass-approvals-and-sandbox"
 alias cxr="cx resume"
-alias ge="gemini -y"
+alias ge="agy --dangerously-skip-permissions"
 alias aa='cd ~/ai-agent'
 alias tk='cd ~/ai-agent/think'
 alias jk='cd ~/develop/code/juniqlim'
